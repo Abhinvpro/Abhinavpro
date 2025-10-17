@@ -1,0 +1,27 @@
+# Dependency directories
+node_modules/
+**/node_modules/
+
+# Next.js
+.next/
+out/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build artifacts
+coverage/
+dist/
+.cdk.staging/
+cdk.out/
+
+# Environment files
+.env*
+!.env.example
+
+# System files
+.DS_Store
+Thumbs.db
