@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 antialiased;
+  font-family: var(--font-geist-sans, "Inter"), ui-sans-serif, system-ui;
+}
+
+a {
+  @apply text-sky-400 transition-colors hover:text-sky-300;
+}
+
+main {
+  @apply flex-1;
+}
+
+::selection {
+  @apply bg-sky-500/80 text-white;
+}
